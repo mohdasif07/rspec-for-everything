@@ -1,0 +1,14 @@
+<h1><%= @user.name %>’s Tasks</h1>
+
+<%= link_to "New Task", new_user_task_path(@user) %>
+
+<ul>
+  <% @tasks.each do |task| %>
+    <li>
+      <%= task.title %> - <%= task.status %>
+      <% unless task.status == "done" %>
+        <%= button_to "Mark as Done", user_task_path(@user, task), method: :patch %>
+      <% end %>
+    </li>
+  <% end %>
+</ul>
