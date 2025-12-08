@@ -62,4 +62,4 @@ end
 
 gem "byebug"
 
-gem "selenium-webdriver", "~> 4.25"
+gem "selenium-webdriver", "~> 4.39"
